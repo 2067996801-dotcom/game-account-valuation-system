@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+Flask-JWT-Extended
+Flask-SQLAlchemy
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
